@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rahul Kumhar</title>
+<title>Rahul Kumhar · Supply Chain &amp; Operations Analytics</title>
+<meta name="description" content="Rahul Kumhar: supply chain and operations analytics at Delhivery. Capacity and manpower planning across 140+ facilities, QuickSight dashboards, and AI-assisted root-cause analysis.">
+<meta property="og:title" content="Rahul Kumhar · Supply Chain &amp; Operations Analytics">
+<meta property="og:description" content="Capacity planning, dashboards and AI automation for a network handling 30 lakh shipments a day.">
+<meta property="og:image" content="me.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -74,7 +78,7 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
     <div class="deco" id="decoR" aria-hidden="true"></div>
     <p class="lead">I turn operations data into planning decisions, and build the tools that make answers fast.</p>
     <span class="rot" aria-live="polite"><i id="rot">Supply chain planner</i></span>
-    <p>Manager, Gateway Engineering at Delhivery. I plan capacity and manpower for pickup facilities across India, find why numbers don't add up, and automate the reporting around it. NIT Rourkela graduate, based in Gurgaon.</p>
+    <p>Manager, Gateway Engineering at Delhivery. I plan capacity and manpower for 140+ First Mile, Last Mile and RPC facilities in a network handling 30 lakh shipments a day, find out why numbers don't add up, and automate the reporting around them. NIT Rourkela graduate, based in Gurgaon.</p>
     <div class="cta">
       <a class="btn" href="#projects">Projects →</a>
       <a class="btn c" href="https://www.linkedin.com/in/rahul-k-5825b122a">LinkedIn ↗</a>
@@ -85,16 +89,19 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
 
 <style>
 .figs{background:var(--pan);padding-block:clamp(28px,4vw,44px)}
-.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 20px}
+.row>div{border-left:3px solid var(--lime);padding-left:16px}
 .row strong{display:block;font-family:"Archivo Black";font-weight:400;font-size:clamp(28px,3.6vw,44px);color:var(--lime);white-space:nowrap}
 .row span{font-size:15px;color:var(--soft)}
 @media(max-width:700px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="figs band" aria-label="Highlights"><div class="wrap row">
-  <div><strong data-n="140">140</strong><span>pickup facilities planned monthly</span></div>
+  <div><strong data-n="140" data-s="+">140+</strong><span>facilities in my capacity and manpower plans</span></div>
+  <div><strong data-n="30" data-s=" lakh">30 lakh</strong><span>shipments a day across the network</span></div>
   <div><strong data-n="10" data-s="%">10%</strong><span>productivity improvement</span></div>
-  <div><strong data-n="2" data-s="x BAU">2x BAU</strong><span>peak volumes planned for BBD and Prime Day</span></div>
-  <div><strong>Minutes</strong><span>for root-cause analysis that took hours</span></div>
+  <div><strong data-n="2" data-s="x BAU">2x BAU</strong><span>peak volumes planned for Big Billion Days and Prime Day</span></div>
+  <div><strong data-n="5000" data-s="+">5,000+</strong><span>facilities tracking volumes on my QuickSight dashboard</span></div>
+  <div><strong>Hours → min</strong><span>root-cause analysis time with the AI agent</span></div>
 </div></section>
 
 <style>
@@ -111,12 +118,10 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
   <div class="job">
     <div><h3>Manager, Gateway Engineering</h3><div class="m" style="margin-top:8px">Delhivery · Gurgaon · July 2025 to present</div></div>
     <ul>
-      <li><b>Capacity and manpower planning</b> for high-volume pickup facilities across India: productivity-based staffing, KPI monitoring and escalations.</li>
-      <li><b>Peak season planning</b> for BBD and Prime Day with BD, HR, Finance and Network teams: forecasts, fleet and manpower needs, and capacity checks across sorters, infrastructure and last mile.</li>
-      <li><b>Volume tracking dashboard</b> on Amazon QuickSight with automated SQL refreshes, tracking actual vs forecast volumes and client trends.</li>
-      <li><b>Facility scorecards</b> covering productivity, cost per kg and per shipment, service levels and pickup performance, linked to incentives.</li>
-      <li><b>Automation and AI:</b> daily reporting pipelines and an AI-assisted root-cause analysis agent.</li>
-      <li><b>Recognised with Delhivery's Bar Raiser – Excellence Award (2026)</b> for building Projection vs Actual and PUR performance dashboards that help operations teams spot and fix gaps early.</li>
+      <li><b>Capacity and manpower planning</b> across 140+ First Mile (pickup), Last Mile (delivery) and Return Processing Center (RPC) facilities, in a network handling 30 lakh shipments a day, driving a 10% productivity improvement.</li>
+      <li><b>AI-powered root-cause analysis:</b> an automated pipeline (scheduled SQL → Google Apps Script → Python) that consolidates volume, projection and pickup-request data for 400+ facilities, plus an AI agent that explains gaps against projection, cutting analysis from hours to minutes. <a href="#agent">See how it works ↓</a></li>
+      <li><b>Peak season planning</b> for Big Billion Days and Prime Day at up to 2x business-as-usual volume: aligned BD, HR, Finance and Network teams on forecasts, fleet and manpower, and validated sorter, infrastructure and last-mile capacity to finalize pickup and delivery acceptance.</li>
+      <li><b>Performance scorecards</b>, monthly and quarterly, tracking productivity, cost per kg and per shipment, service levels, lost shipments and delivery success rate; linked to incentives to improve accountability.</li>
     </ul>
   </div>
 </div></section>
@@ -143,8 +148,8 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
   <div class="agent">
     <div>
       <p style="margin:0">Planning teams often ask why a facility is above or below projection. Answering used to mean pulling several data sources, pivoting them by hand and comparing.</p>
-      <p>I built a daily pipeline that combines volume, projection and pickup-request data into one validated dataset, and an AI agent that answers these questions in plain language. The AI decides what to check; tested Python functions calculate every number, so the agent can't invent figures.</p>
-      <p>It breaks a gap down by client, and separates <b>fewer pickups</b> from <b>fewer shipments per pickup</b>, which call for different actions.</p>
+      <p>I built a daily pipeline that combines volume, projection and pickup-request data for 400+ facilities into one validated dataset, and an AI agent that answers these questions in plain language. The AI decides what to check; tested Python functions calculate every number, so the agent can't invent figures.</p>
+      <p>It breaks a gap down by client, and separates <b>fewer pickups</b> from <b>fewer shipments per pickup</b>, which call for different actions. What used to take hours now takes minutes.</p>
       <div class="tags"><span>SQL (Trino)</span><span>Google Apps Script</span><span>Python (pandas)</span><span>Claude Code</span><span>LLM tool use</span></div>
     </div>
     <div class="demo" aria-label="How the agent answers a question">
@@ -171,10 +176,23 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
 .card summary{cursor:pointer;font-weight:600;min-height:32px}
 .card details p{margin-top:8px}
 .card a{font-weight:700;margin-top:auto}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card.feat{grid-column:1/-1;background:var(--ink);color:#f4f4ef;border-color:var(--ink);padding:clamp(24px,3vw,36px)}
+.card.feat:hover{box-shadow:6px 6px 0 var(--lime)}
+.card.feat h3{font-size:clamp(22px,2.4vw,28px)}
+.card.feat p,.card.feat li{color:var(--soft)}
+.card.feat ul{margin:4px 0 0;padding-left:20px;display:grid;gap:6px}
+.fstats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+.fstats div{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.fstats strong{display:block;font-family:"Archivo Black";font-weight:400;font-size:clamp(22px,2.6vw,30px);color:var(--lime)}
+.fstats span{font-size:14px;color:var(--soft)}
+.award-line{display:flex;align-items:center;gap:10px;align-self:flex-start;background:var(--lime);color:var(--ink);font-weight:700;font-size:15px;padding:8px 14px;border-radius:10px;margin-top:6px}
+.card.feat details{border-color:var(--line)}
+@media(max-width:760px){.grid,.fstats{grid-template-columns:1fr}}
+.job li a{font-weight:600}
 </style>
 <section id="projects" class="band cr"><div class="wrap reveal">
   <h2>Projects</h2>
+  <p class="lede">Work projects are described in general terms; no company data is shown.</p>
   <div class="chips" id="chips">
     <button class="chip" aria-pressed="true" data-f="all">All</button>
     <button class="chip" aria-pressed="false" data-f="auto">Automation and AI</button>
@@ -182,6 +200,21 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
     <button class="chip" aria-pressed="false" data-f="dash">Dashboards</button>
   </div>
   <div class="grid" id="grid">
+    <article class="card feat" data-c="dash">
+      <span class="k">Featured · Dashboards</span><h3>Volume tracking dashboard</h3>
+      <p>Replaced a manual Google Sheets tracker with a SQL-backed Amazon QuickSight dashboard with automated daily refreshes, adopted by facilities across India to track actual pickup and landing trends.</p>
+      <div class="fstats">
+        <div><strong>5,000+</strong><span>facilities using it daily</span></div>
+        <div><strong>3x a day</strong><span>refreshes during peak season</span></div>
+        <div><strong>Facility → director</strong><span>drill-downs in one view</span></div>
+      </div>
+      <ul>
+        <li>Actual vs forecast volume tracking, client-level trends and day-over-day variance for pickup and landing.</li>
+        <li>The main visibility tool during Big Billion Days and peak season, when refreshes went up to three times a day to give operations near real-time numbers.</li>
+      </ul>
+      <span class="award-line"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8 7 22l5-3 5 3-1.5-8.2"/></svg>Won Delhivery's Bar Raiser – Excellence Award (2026)</span>
+      <details><summary>Tools</summary><p>Amazon QuickSight, SPICE incremental refresh, calculated fields for month-to-date averages, Trino SQL.</p></details>
+    </article>
     <article class="card" data-c="auto">
       <span class="k">Automation and AI</span><h3>AI root-cause analysis agent</h3>
       <p>Answers questions about volume gaps in plain language, backed by tested Python tools.</p>
@@ -194,18 +227,13 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
     </article>
     <article class="card" data-c="plan">
       <span class="k">Planning</span><h3>Productivity-based manpower planning</h3>
-      <p>Sets facility staffing from productivity targets, so plans follow volume instead of habit.</p>
+      <p>Sets staffing for 140+ facilities from productivity targets, so plans follow volume instead of habit. Contributed to a 10% productivity improvement.</p>
       <details><summary>The method</summary><p>Pickups per person per day times shipments per pickup gives output per person; planned volume divided by that gives the people needed. It handles marketplace vs warehouse pickups, mid-month revisions and shared staff.</p></details>
     </article>
     <article class="card" data-c="plan">
       <span class="k">Planning</span><h3>Peak season planning</h3>
-      <p>Volume, fleet and manpower plans for BBD and Prime Day, built with BD, HR, Finance and Network teams.</p>
-      <details><summary>What it involved</summary><p>Forecasts up to twice normal volume, capacity checks across sorters, infrastructure and last mile, and several plan versions before final pickup and delivery acceptance.</p></details>
-    </article>
-    <article class="card" data-c="dash">
-      <span class="k">Dashboards</span><h3>Volume tracking dashboard</h3>
-      <p>Amazon QuickSight on SQL datasets: actual vs forecast volumes, client trends and day-over-day change, refreshed automatically.</p>
-      <details><summary>Tools and recognition</summary><p>QuickSight, SPICE incremental refresh, calculated fields for month-to-date averages, Trino SQL. This dashboard work earned the Bar Raiser – Excellence Award in 2026.</p></details>
+      <p>Volume, fleet and manpower plans for Big Billion Days and Prime Day, built with BD, HR, Finance and Network teams.</p>
+      <details><summary>What it involved</summary><p>Forecasts up to 2x business-as-usual volume, capacity checks across sorters, infrastructure and last mile, and several plan versions before final pickup and delivery acceptance.</p></details>
     </article>
     <article class="card" data-c="dash">
       <span class="k">Dashboards</span><h3>Supply chain freight analytics</h3>
@@ -234,8 +262,8 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
   <div class="skills">
     <div><h3>Data and analytics</h3><ul><li>SQL (Trino, CTEs, window functions)</li><li>Python (pandas)</li><li>Excel</li><li>Google Sheets</li></ul></div>
     <div><h3>BI and reporting</h3><ul><li>Amazon QuickSight</li><li>Power BI</li></ul></div>
-    <div><h3>Automation and AI</h3><ul><li>Google Apps Script</li><li>Claude Code</li><li>AI agents (LLM tool use)</li><li>Workflow automation</li></ul></div>
-    <div><h3>Domain</h3><ul><li>Supply chain planning</li><li>Capacity and manpower planning</li><li>Volume forecasting</li><li>Root-cause analysis</li></ul></div>
+    <div><h3>Automation and AI</h3><ul><li>Google Apps Script</li><li>Claude Code</li><li>AI agents (LLM tool use)</li><li>Python automation</li><li>Workflow automation</li></ul></div>
+    <div><h3>Domain</h3><ul><li>Supply chain planning</li><li>Capacity and manpower planning</li><li>Volume forecasting</li><li>Productivity analytics</li><li>Root-cause analysis</li></ul></div>
   </div>
   <div class="creds">
     <div class="cred award"><span class="badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.8 7 22l5-3 5 3-1.5-8.2"/></svg></span><div><b>Bar Raiser – Excellence Award</b><span>Delhivery · September 2026 · for data analysis and problem-solving: Projection vs Actual and PUR performance dashboards on QuickSight</span></div></div>
@@ -281,7 +309,7 @@ nav a:hover,nav a.on{color:#fff;border-color:var(--lime)}nav a:focus-visible{out
     <div class="act hi">
       <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d9fb2c" stroke-width="2" stroke-linecap="round"><circle cx="13" cy="4" r="2"/><path d="M9 21l2-6 3 3v3M6 12l3-3 4 1 2 3 3 1M11 15l-2-6"/></svg></span>
       <h3>Athletics team manager and athlete</h3>
-      <p>Represented NIT Rourkela at Inter-NIT and Prakram, and managed the team's schedules, travel and participation.</p>
+      <p>Represented NIT Rourkela at Inter-NIT and Parakram, and managed the team's schedules, travel and participation.</p>
     </div>
     <div class="act hi">
       <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#d9fb2c" stroke-width="2" stroke-linecap="round"><path d="M2 12h3M19 12h3M5 8v8M19 8v8M8 6v12M16 6v12M8 12h8"/></svg></span>
@@ -356,7 +384,7 @@ footer .mail{color:#2b2b22}.small{margin-top:32px;font-size:14px;color:#3a3a2e}
   const cio=new IntersectionObserver(es=>es.forEach(e=>{
     if(!e.isIntersecting)return;cio.unobserve(e.target);
     const el=e.target,n=+el.dataset.n,s=el.dataset.s||'';if(reduce)return;
-    const t=performance.now();const tick=now=>{const k=Math.min(1,(now-t)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3)))+s;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
+    const t=performance.now();const tick=now=>{const k=Math.min(1,(now-t)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('en-IN')+s;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick);
   }),{threshold:.6});
   document.querySelectorAll('[data-n]').forEach(el=>cio.observe(el));
 
